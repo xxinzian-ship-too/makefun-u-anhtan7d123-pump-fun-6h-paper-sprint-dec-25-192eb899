@@ -49,7 +49,7 @@ class Position:
 
 @dataclass
 class RiskLimits:
-    reserve_floor_sol: float = 2.0
+    reserve_floor_sol: float = 2.0  # never spend below this paper reserve
     stake_fraction: float = 0.08
     max_stake_sol: float = 1.5
     min_stake_sol: float = 0.05
